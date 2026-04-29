@@ -9,7 +9,7 @@ const Card = ({ songName, artist, img, type }) => {
     <div>
       <div
         onClick={() => setactive(!active)}
-        className={`group   m-auto hover:-translate-y-1.5 transition duration-300 ease-in-out bg-white h-20 w-90 rounded-xl cursor-pointer`}
+        className={`group m-auto hover:-translate-y-1.5 transition duration-300 ease-in-out bg-white h-20 w-90 rounded-xl cursor-pointer`}
       >
         <div className="left flex justify-between items-center p-2">
           <div className="flex gap-4 items-center">
