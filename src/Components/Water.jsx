@@ -5,8 +5,8 @@ const Water = () => (
     fill="url(#gradient)"
     style={{ display: "block", height: "300px" }}
     options={{
-      height: 100, // wave base height
-      amplitude: 30, // wave size (bigger = taller waves 🌊)
+      height: 100,          // wave base height
+      amplitude: 30,        // wave size (bigger = taller waves 🌊)
       speed: 0.2,
       points: 3,
     }}
